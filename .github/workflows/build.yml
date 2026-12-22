@@ -1,5 +1,5 @@
-- name: Compilar plugin con Maven
-run: mvn -B -ntp package --file pom.xml
+- name: Build LowFire ClayAPI
+
 on:
   push:
     branches: [ main, master ]

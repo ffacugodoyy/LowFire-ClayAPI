@@ -1,5 +1,5 @@
-name: Build LowFireClayAPI
-
+- name: Compilar plugin con Maven
+run: mvn -B -ntp package --file pom.xml
 on:
   push:
     branches: [ main, master ]

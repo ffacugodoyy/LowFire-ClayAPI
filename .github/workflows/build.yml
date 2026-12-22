@@ -1,4 +1,4 @@
-- name: Build LowFire ClayAPI
+name: Build LowFireClayAPI
 
 on:
   push:

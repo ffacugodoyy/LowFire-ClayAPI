@@ -1,0 +1,14 @@
+name: LowFireClayAPI
+version: 1.0.0
+main: com.lowfire.clayapi.LowFireClayAPI
+api-version: '26.1'
+author: RocketProgrammer (LowFire)
+description: Message broker híbrido (Mail, Package, Delivery y DataBase) para el ecosistema LowFire.
+commands:
+  clay:
+    description: Administración y depuración de LowFire ClayAPI
+    aliases: [lfclay]
+    permission: lowfire.clay.admin
+permissions:
+  lowfire.clay.admin:
+    default: op

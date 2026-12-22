@@ -1,0 +1,8 @@
+# Permisos verificados por código antes de entregar cualquier Mail con ACTION
+rules:
+  LFEconomyPlus->LFLuckyCoin:
+    - READ
+    - ACTION
+  LFLuckyCoin->LFEconomyPlus:
+    - READ
+    - WRITE_STATE
